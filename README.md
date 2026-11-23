@@ -4,7 +4,7 @@ A VR escape room game built in Unity for COMP 590 (Assignment 6).
 
 **Team:** Grace, Lucy, Lauren, Julianne
 
-**Demo video:** https://studio.youtube.com/video/I5G2H18pYtc/edit
+**Demo video:** https://youtu.be/I5G2H18pYtc 
 
 ## Game Overview
 
