@@ -33,7 +33,7 @@ No Custom Shaders or Particle Systems
 
 ### Presence (Beyond Visuals)
 
-Our original design centered on audio: each car in the matching grid was meant to have its own honk sound, and the player would match cars by how they sound as well as how they look, using spatial audio to create the feeling of standing in a busy street. We were not able to implement audio in this build, so the game currently provides visual feedback only (card flips, matched cards locking in place, and the "You Escaped" message). [If you added any other non-visual feedback, such as controller haptics, describe it here.]
+Our original design centered on audio: each car in the matching grid was meant to have its own honk sound, and the player would match cars by how they sound as well as how they look, using spatial audio to create the feeling of standing in a busy street. We were not able to implement audio in this build, so the game currently provides visual feedback only (card flips, matched cards locking in place, and the "You Escaped" message).
 
 ### Known Limitations / Future Work
 
