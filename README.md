@@ -4,8 +4,53 @@ A VR escape room game built in Unity for COMP 590 (Assignment 6).
 
 **Team:** Grace, Lucy, Lauren, Julianne
 
-**Demo video:** 
-https: https://youtu.be/tZpWe5vVCY8
+**Demo video:** https://studio.youtube.com/video/I5G2H18pYtc/edit
+
+## Game Overview
+
+**Honk Twice** is a VR escape room where the player must find their way out through a series of three puzzles. The experience is built around attention and listening: the final puzzle asks the player to match cars by how they look *and* how they sound, echoing the focus needed to safely cross a busy street.
+
+### Puzzles
+
+The puzzles are completed in order, and each one unlocks the next.
+
+1. **Puzzle 1: Find the Key.** The player explores the environment to locate a hidden key and picks it up.
+2. **Puzzle 2: Use the Key to Open the Chest.** The player brings the key to the chest and uses it to unlock and open it, revealing the next challenge.
+3. **Puzzle 3: Matching Grid.** The player is presented with a grid of face-down cards. Selecting a card flips it so the player can compare it against other cars. Finding a matching pair locks both cards in place; a mismatch flips them back and costs an attempt. Remaining attempts are tracked as the player plays.
+
+### Win / Lose Conditions
+
+- **Win:** Matching every pair in the grid completes the final puzzle and displays a **"You Escaped"** UI message.
+- **Lose:** Running out of attempts on the matching grid means the player has failed and must try again.
+
+### Movement
+
+Continuous movement using the controller thumbstick
+
+### Particle System and Custom Shaders
+
+No Custom Shaders or Particle Systems
+
+### Presence (Beyond Visuals)
+
+Our original design centered on audio: each car in the matching grid was meant to have its own honk sound, and the player would match cars by how they sound as well as how they look, using spatial audio to create the feeling of standing in a busy street. We were not able to implement audio in this build, so the game currently provides visual feedback only (card flips, matched cards locking in place, and the "You Escaped" message). [If you added any other non-visual feedback, such as controller haptics, describe it here.]
+
+### Known Limitations / Future Work
+
+- **Audio:** Honk sounds, spatial audio, and sound-based matching were part of our original pitch but are not implemented. This is the most significant gap between our final build and our initial vision.
+- **Car escape:** We originally planned for the player to escape by getting into a car at the end of the game. We ran out of time, so the ending is currently a simple **"You Escaped"** UI message shown when the final puzzle is solved.
+- **With more time** we would add audio, the car escape sequence, the street environment, and additional levels.
+
+## Outside Resources
+
+- Meta XR All-in-One SDK
+- Unity XR packages (Input System, URP)
+- Adventure demo kit by Hunter Arc Studio from the Unity Asset Store
+- Simple Low Poly Keys by 3Digitalis from the Unity Asset Store
+- Yughues Free Sand Materials by Nobiax/Yughus from the Unity Asset Store
+- https://www.youtube.com/watch?v=naleCT1D684 - How To Create Night Lighting In Unity URP | Step by Step Tutorial | Unity 6 | Realistic Lighting |
+- https://www.youtube.com/watch?v=VCi_ts5Ubwk - 🗺 Fast HDRI Sky Unity URP - How To Make - Quick Tip
+- Game end screen logic generated and guided by Claude
 
 ## Requirements
 
@@ -44,20 +89,3 @@ If the simulator does not launch: **Edit > Project Settings > XR Plug-in Managem
 - Prefer one prefab or scene per puzzle to avoid scene merge conflicts. Tell the group before editing the main scene.
 - Always commit `.meta` files with their assets. Move or delete assets inside the Unity Editor only.
 - Do not commit `Library/`, `Temp/`, `Logs/`, `UserSettings/`, build folders, or `.DS_Store`.
-
-## Game Overview
-
-_Theme, puzzles, win/lose conditions, movement, particle system, custom shader, and the non-visual sense (e.g. audio) go here._
-
-## Outside Resources
-
-_List every asset, tutorial, or package used, with attribution._
-
-- Meta XR All-in-One SDK
-- Unity XR packages (Input System, URP)
-- Adventure demo kit by Hunter Arc Studio from the Unity Asset Store
-- Simple Low Poly Keys by 3Digitalis from the Unity Asset Store
-- Yughues Free Sand Materials by Nobiax/Yughus from the Unity Asset Store
-- https://www.youtube.com/watch?v=naleCT1D684 - How To Create Night Lighting In Unity URP | Step by Step Tutorial | Unity 6 | Realistic Lighting |
-- https://www.youtube.com/watch?v=VCi_ts5Ubwk - 🗺 Fast HDRI Sky Unity URP - How To Make - Quick Tip
-- Game end screen logic generated and guided by Claude
